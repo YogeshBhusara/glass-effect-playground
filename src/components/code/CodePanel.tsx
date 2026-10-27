@@ -84,6 +84,20 @@ export function CodePanel() {
       <pre className="flex-1 overflow-auto p-4 font-mono text-[11px] leading-[1.6] text-emerald-300/75">
         <code>{code}</code>
       </pre>
+
+      <p className="border-t border-white/[0.04] px-4 py-2 text-[10px] text-white/35">
+        Preview uses WebGL edge refraction (like{" "}
+        <a
+          href="https://experiments.thisiswhitespace.com/liquid-glass-recorder"
+          target="_blank"
+          rel="noreferrer"
+          className="text-white/50 underline-offset-2 hover:text-white/70 hover:underline"
+        >
+          Liquid Glass Recorder
+        </a>
+        ). Export is CSS <code className="text-white/45">backdrop-filter</code>{" "}
+        for production sites.
+      </p>
     </section>
   );
 }
